@@ -1,0 +1,82 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  padding: 32px;
+  background: linear-gradient(135deg, #0770e3 0%, #055fb3 100%);
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.App-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.App-heading {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+.App-main {
+  padding: 48px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.App-text {
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+  color: #666;
+}
+
+.calendar-container {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 24px;
+  margin: 24px auto;
+  max-width: 600px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.continue-button {
+  background: #0770e3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.continue-button:hover {
+  background: #055fb3;
+  transform: translateY(-1px);
+}
+
+.continue-button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .App-header {
+    padding: 24px;
+  }
+  
+  .App-heading {
+    font-size: 2rem;
+  }
+  
+  .App-main {
+    padding: 24px 16px;
+  }
+  
+  .calendar-placeholder {
+    padding: 32px 16px;
+  }
+}
